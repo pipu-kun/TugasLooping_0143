@@ -23,5 +23,6 @@ bool cekFibonacci(int f) {
         a = b;
         b = next;
     }
+    return false;
 
 }
