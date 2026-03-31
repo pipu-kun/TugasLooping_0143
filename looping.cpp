@@ -57,6 +57,6 @@ void menu() {
     cout << "Pilihan: ";
     cin >> pilihan;
     cout << endl;
-    
-
 }
+
+void option() {}
