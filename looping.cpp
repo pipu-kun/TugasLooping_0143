@@ -47,3 +47,7 @@ void outputFibonacci() {
      else
         cout << angka << " tidak termasuk dalam deret Fibonacci." << endl;
 }
+
+void menu() {
+    
+}
