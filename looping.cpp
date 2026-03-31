@@ -15,5 +15,13 @@ bool cekPrima(int p) {
 }
 
 bool cekFibonacci(int f) {
-    
+        if (f < 0) return false;
+    int a = 0, b = 1;
+    while (a <= f) {
+        if (a == f) return true;
+        int next = a + b;
+        a = b;
+        b = next;
+    }
+
 }
