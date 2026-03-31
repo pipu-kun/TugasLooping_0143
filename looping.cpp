@@ -32,4 +32,6 @@ void inputAngka() {
     cin >> angka;
 }
 
-void outputPrima() {}
+void outputPrima() {
+    inputAngka();
+}
