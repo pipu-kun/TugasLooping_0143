@@ -44,5 +44,6 @@ void outputFibonacci() {
     inputAngka();
     if (cekFibonacci(angka))
         cout << angka << " termasuk dalam deret Fibonacci." << endl;
-    
+     else
+        cout << angka << " tidak termasuk dalam deret Fibonacci." << endl;
 }
