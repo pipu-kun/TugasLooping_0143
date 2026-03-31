@@ -41,5 +41,5 @@ void outputPrima() {
 }
 
 void outputFibonacci() {
-    
+    inputAngka();
 }
