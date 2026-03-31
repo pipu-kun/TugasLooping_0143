@@ -26,3 +26,7 @@ bool cekFibonacci(int f) {
     return false;
 
 }
+
+void inputAngka() {
+    
+}
