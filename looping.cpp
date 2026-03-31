@@ -42,4 +42,7 @@ void outputPrima() {
 
 void outputFibonacci() {
     inputAngka();
+    if (cekFibonacci(angka))
+        cout << angka << " termasuk dalam deret Fibonacci." << endl;
+    
 }
