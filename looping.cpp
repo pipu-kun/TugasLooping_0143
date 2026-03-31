@@ -28,5 +28,6 @@ bool cekFibonacci(int f) {
 }
 
 void inputAngka() {
-    
+    cout << "Masukan angka:";
+    cin >> angka;
 }
