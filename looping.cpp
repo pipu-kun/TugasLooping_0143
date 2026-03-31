@@ -59,4 +59,21 @@ void menu() {
     cout << endl;
 }
 
-void option() {}
+void option() {
+    while (true) {
+        menu();
+        switch (pilihan) {
+            case 1:
+                outputPrima();
+                break;
+            case 2:
+                outputFibonacci();
+                break;
+            case 0:
+                cout << "Program selesai. Terima kasih!" << endl;
+            default:
+                cout << "Pilihan tidak valid!" << endl;
+        }
+    }
+
+}
