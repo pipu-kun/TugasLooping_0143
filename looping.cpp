@@ -71,9 +71,15 @@ void option() {
                 break;
             case 0:
                 cout << "Program selesai. Terima kasih!" << endl;
+                return;
             default:
                 cout << "Pilihan tidak valid!" << endl;
         }
     }
 
+}
+
+int main () {
+    option();
+    return 0;
 }
