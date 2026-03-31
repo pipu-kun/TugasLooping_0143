@@ -31,3 +31,5 @@ void inputAngka() {
     cout << "Masukan angka:";
     cin >> angka;
 }
+
+void outputPrima() {}
