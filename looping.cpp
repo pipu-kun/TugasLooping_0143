@@ -49,5 +49,14 @@ void outputFibonacci() {
 }
 
 void menu() {
+     cout << "\n=== MENU UTAMA ===\n";
+    cout << "1. Cek Bilangan Prima\n";
+    cout << "2. Cek Bilangan Fibonacci\n";
+    cout << "0. Keluar/exit\n";
+    cout << "---------------------\n";
+    cout << "Pilihan: ";
+    cin >> pilihan;
+    cout << endl;
     
+
 }
