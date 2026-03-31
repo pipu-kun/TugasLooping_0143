@@ -35,8 +35,11 @@ void inputAngka() {
 void outputPrima() {
     inputAngka();
     if (cekPrima(angka))
-        cout << angka << " adalah bilangan prima.\n";
+        cout << angka << " adalah bilangan prima." << endl;
     else
-        cout << angka << " bukan bilangan prima.\n";
+        cout << angka << " bukan bilangan prima." << endl;
+}
 
+void outputFibonacci() {
+    
 }
